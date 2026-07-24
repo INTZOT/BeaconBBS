@@ -1,6 +1,6 @@
 # BeaconBBS
 
-基于 Flarum 1.8
+基于 Flarum 1.8 
 
 ## 快速开始
 

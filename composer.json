@@ -34,7 +34,11 @@
         "flarum/sticky": "^1.8",
         "flarum/subscriptions": "^1.8",
         "flarum/suspend": "^1.8",
-        "flarum/tags": "^1.8"
+        "flarum/tags": "^1.8",
+        "fof/links": "^1.4",
+        "fof/nightmode": "^1.6",
+        "fof/upload": "^1.9",
+        "ziiven/flarum-daily-check-in": "^0.3.7"
     },
     "repositories": [
         {
