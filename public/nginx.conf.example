@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------
+# Nginx configuration template for BeaconBBS
+#
+# Copy this to your nginx server block configuration.
+# The document root must point to the `public/` directory.
+# ---------------------------------------------------------------
+
+# server {
+#     listen 80;
+#     server_name beaconbbs.test;
+#     root /path/to/BeaconBBS/public;
+#     index index.php;
+#
+#     # File upload limit
+#     client_max_body_size 50M;
+#
+#     location / {
+#         try_files $uri $uri/ /index.php?$query_string;
+#     }
+#
+#     location ~ \.php$ {
+#         fastcgi_pass   127.0.0.1:9000;
+#         fastcgi_index  index.php;
+#         fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+#         include        fastcgi_params;
+#     }
+#
+#     # Deny access to sensitive files
+#     location ~ /\.ht {
+#         deny all;
+#     }
+#
+#     location ~ /(composer\.(json|lock)|config\.php|extend\.php|flarum$) {
+#         deny all;
+#     }
+# }

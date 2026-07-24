@@ -1,0 +1,39 @@
+// ============================================================
+// BeaconBBS - Admin Panel Theme
+// ============================================================
+//
+// 后台管理面板的品牌化样式。
+// ============================================================
+
+@beacon-primary: #1e40af;
+@beacon-dark:    #0f172a;
+
+// 后台侧边栏品牌标识
+.AdminNav {
+    .AdminNav-header {
+        background: @beacon-dark;
+        padding: 20px 16px;
+
+        h1 {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        &::after {
+            content: "BeaconBBS Admin";
+            display: block;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 11px;
+            margin-top: 4px;
+        }
+    }
+}
+
+// 后台主按钮
+.AdminPage {
+    .Button--primary {
+        background: @beacon-primary;
+        &:hover { background: darken(@beacon-primary, 8%); }
+    }
+}

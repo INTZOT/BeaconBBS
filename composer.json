@@ -1,0 +1,68 @@
+{
+    "name": "beaconbbs/forum",
+    "description": "BeaconBBS - A modern forum community built on Flarum.",
+    "type": "project",
+    "keywords": [
+        "forum",
+        "discussion",
+        "beaconbbs"
+    ],
+    "homepage": "https://beaconbbs.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "BeaconBBS Team",
+            "email": "admin@beaconbbs.com",
+            "homepage": "https://beaconbbs.com"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/beaconbbs/forum"
+    },
+    "require": {
+        "php": "^8.1",
+        "beaconbbs/core": "*@dev",
+        "flarum-lang/chinese-simplified": "^1.6",
+        "flarum/bbcode": "^1.8",
+        "flarum/core": "^1.8",
+        "flarum/emoji": "^1.8",
+        "flarum/lang-english": "^1.8",
+        "flarum/lock": "^1.8",
+        "flarum/markdown": "^1.8",
+        "flarum/mentions": "^1.8",
+        "flarum/statistics": "^1.8",
+        "flarum/sticky": "^1.8",
+        "flarum/subscriptions": "^1.8",
+        "flarum/suspend": "^1.8",
+        "flarum/tags": "^1.8"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "workbench/beaconbbs",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "BeaconBBS\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BeaconBBS\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {},
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "flarum/extension-manager": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

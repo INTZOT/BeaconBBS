@@ -1,0 +1,188 @@
+// ============================================================
+// BeaconBBS - Forum Theme Variables & Overrides
+// ============================================================
+//
+// Flarum 使用 Less 作为 CSS 预处理器。
+// 此文件定义 BeaconBBS 的品牌颜色、字体和全局样式。
+// 覆盖 Flarum 默认 Less 变量来定制外观。
+// ============================================================
+
+// -----------------------------------------------------------
+// 品牌颜色 (BeaconBBS Brand Colors)
+// -----------------------------------------------------------
+@beacon-primary:   #1e40af;   // 主色 — 深蓝
+@beacon-secondary: #3b82f6;   // 辅助色 — 亮蓝
+@beacon-accent:    #f59e0b;   // 强调色 — 琥珀金
+@beacon-dark:      #0f172a;   // 深色背景
+@beacon-light:     #f8fafc;   // 浅色背景
+@beacon-success:   #10b981;   // 成功绿
+@beacon-danger:    #ef4444;   // 危险红
+@beacon-warning:   #f59e0b;   // 警告黄
+@beacon-info:      #06b6d4;   // 信息青
+
+// -----------------------------------------------------------
+// Flarum 核心变量覆盖
+// -----------------------------------------------------------
+@primary-color:          @beacon-primary;
+@primary-desaturated:    lighten(@primary-color, 20%);
+@secondary-color:        @beacon-secondary;
+
+// Body
+@body-bg:                @beacon-light;
+@text-color:             #334155;
+@heading-color:          @beacon-dark;
+@link-color:             @beacon-primary;
+@link-hover-color:       darken(@beacon-primary, 10%);
+
+// Header
+@header-bg:              @beacon-dark;
+@header-color:           #e2e8f0;
+@header-control-bg:      rgba(255, 255, 255, 0.08);
+@header-control-color:   #cbd5e1;
+
+// Hero (欢迎横幅)
+@hero-bg:                linear-gradient(135deg, @beacon-dark 0%, @beacon-primary 100%);
+@hero-color:             #ffffff;
+@hero-muted-color:       rgba(255, 255, 255, 0.7);
+
+// 导航
+@nav-bg:                 @beacon-dark;
+@nav-color:              #94a3b8;
+
+// 按钮
+@button-bg:              @beacon-primary;
+@button-color:           #ffffff;
+@button-primary-bg:      @beacon-secondary;
+@button-primary-color:   #ffffff;
+
+// 徽章
+@badge-bg:               @beacon-accent;
+@badge-color:            @beacon-dark;
+
+// 边框 & 圆角
+@border-color:           #e2e8f0;
+@border-radius:          8px;
+@border-radius-sm:       4px;
+
+// 字体
+@font-family-base:       "Inter", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+@font-family-heading:    "Inter", "PingFang SC", "Microsoft YaHei", sans-serif;
+@font-size-base:         14px;
+@line-height-base:       1.6;
+
+// -----------------------------------------------------------
+// 自定义论坛头部 (Hero Banner)
+// -----------------------------------------------------------
+.Hero {
+    background: @hero-bg !important;
+    padding: 40px 0;
+    text-align: center;
+
+    .Hero-title {
+        font-size: 28px;
+        font-weight: 700;
+        color: @hero-color;
+        margin-bottom: 8px;
+    }
+
+    .Hero-subtitle {
+        font-size: 15px;
+        color: @hero-muted-color;
+        font-weight: 400;
+    }
+}
+
+// -----------------------------------------------------------
+// 论坛导航栏优化
+// -----------------------------------------------------------
+.App-header {
+    background: @header-bg;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.Header-controls {
+    .Button {
+        border-radius: @border-radius-sm;
+        transition: background 0.2s ease;
+        color: @header-control-color;
+
+        &:hover {
+            background: @header-control-bg;
+            color: #ffffff;
+        }
+    }
+}
+
+// -----------------------------------------------------------
+// 帖子卡片美化
+// -----------------------------------------------------------
+.DiscussionListItem {
+    border-radius: @border-radius;
+    border: 1px solid @border-color;
+    margin-bottom: 8px;
+    padding: 16px;
+    background: #ffffff;
+    transition: box-shadow 0.2s ease;
+
+    &:hover {
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+}
+
+.Post {
+    border-radius: @border-radius;
+    margin-bottom: 12px;
+}
+
+// -----------------------------------------------------------
+// 按钮样式
+// -----------------------------------------------------------
+.Button {
+    border-radius: @border-radius-sm;
+    font-weight: 500;
+    transition: all 0.15s ease;
+
+    &--primary {
+        background: @button-primary-bg;
+        color: @button-primary-color;
+        box-shadow: 0 2px 4px rgba(30, 64, 175, 0.3);
+
+        &:hover {
+            background: darken(@button-primary-bg, 8%);
+            box-shadow: 0 4px 8px rgba(30, 64, 175, 0.4);
+        }
+    }
+}
+
+// -----------------------------------------------------------
+// Footer 页脚
+// -----------------------------------------------------------
+.App-footer {
+    background: @beacon-dark;
+    color: #94a3b8;
+    padding: 24px 0;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 40px;
+
+    a {
+        color: @beacon-secondary;
+        &:hover { color: lighten(@beacon-secondary, 15%); }
+    }
+}
+
+// -----------------------------------------------------------
+// 响应式优化
+// -----------------------------------------------------------
+@media (max-width: 768px) {
+    .Hero {
+        padding: 24px 0;
+
+        .Hero-title { font-size: 22px; }
+        .Hero-subtitle { font-size: 13px; }
+    }
+
+    .DiscussionListItem {
+        padding: 12px;
+    }
+}

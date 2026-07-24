@@ -1,0 +1,94 @@
+# ============================================================
+# BeaconBBS - English Language Pack
+# ============================================================
+# Custom translations for the BeaconBBS forum.
+# ============================================================
+
+core:
+  forum:
+    title: BeaconBBS
+    description: A lightweight, modern community forum.
+    powered_by: Powered by BeaconBBS
+
+  nav:
+    home: Home
+    all_discussions: All Discussions
+    tags: Categories
+    search: Search
+    log_in: Log In
+    sign_up: Sign Up
+    log_out: Log Out
+    profile: Profile
+    settings: Settings
+    administration: Administration
+
+  discussion:
+    new: New Discussion
+    start: Start a Discussion
+    reply: Reply
+    replies: replies
+    views: views
+    last_reply: Last Reply
+    no_results: No discussions yet
+    locked: Locked
+    sticky: Sticky
+    closed: Closed
+
+  action:
+    save: Save
+    edit: Edit
+    delete: Delete
+    confirm: Confirm
+    cancel: Cancel
+    submit: Submit
+    preview: Preview
+    restore: Restore
+    report: Report
+
+  user:
+    member_since: Member since
+    last_seen: Last seen
+    posts: Posts
+    discussions: Discussions
+    joined: Joined
+    email: Email
+    username: Username
+    password: Password
+    confirm_password: Confirm Password
+    remember_me: Remember Me
+    forgot_password: Forgot Password?
+
+  notification:
+    title: Notifications
+    mark_all_read: Mark All as Read
+    empty: No notifications
+    mentioned: mentioned you
+    replied: replied to your post
+
+  search:
+    placeholder: Search discussions...
+    no_results: No results found
+    all_results: View all results
+
+  error:
+    generic: Something went wrong. Please try again.
+    not_found: Page not found.
+    permission_denied: Permission denied.
+    rate_limit: Too many requests. Please try again later.
+
+  email:
+    hello: Hello
+    activate_account: Activate Account
+    reset_password: Reset Password
+    notification_footer: This email was sent automatically by BeaconBBS. Please do not reply.
+
+beaconbbs:
+  brand:
+    name: BeaconBBS
+    slogan: Lightweight · Modern · Community-driven
+  footer:
+    copyright: "© {year} BeaconBBS. All rights reserved."
+    powered: Built on Flarum
+  welcome:
+    title: Welcome to BeaconBBS
+    message: A modern community forum. Join the conversation!

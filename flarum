@@ -1,0 +1,43 @@
+#!/usr/bin/env php
+<?php
+
+/*
+ * BeaconBBS - Flarum CLI 入口
+ *
+ * 用法: php flarum [command]
+ *
+ * 常用命令:
+ *   php flarum cache:clear        清除所有缓存
+ *   php flarum info               显示环境信息
+ *   php flarum install            命令行安装
+ *   php flarum migrate            运行数据库迁移
+ *   php flarum assets:publish     发布静态资源
+ *   php flarum extension:enable   启用扩展
+ *   php flarum extension:disable  禁用扩展
+ */
+
+if (PHP_SAPI !== 'cli') {
+    echo 'This script must be run from the command line.' . PHP_EOL;
+    exit(1);
+}
+
+// 加载 Composer autoloader
+$autoload = __DIR__ . '/vendor/autoload.php';
+if (! file_exists($autoload)) {
+    echo 'Error: Dependencies not installed. Please run: composer install' . PHP_EOL;
+    exit(1);
+}
+
+require $autoload;
+
+// 启动 Flarum Console
+// Flarum Console Server 需要 SiteInterface 实例
+// 这里直接使用 Flarum\Foundation\Site
+$site = \Flarum\Foundation\Site::fromPaths([
+    'base'    => __DIR__,
+    'public'  => __DIR__ . '/public',
+    'storage' => __DIR__ . '/storage',
+]);
+
+$server = new \Flarum\Console\Server($site);
+$server->listen();

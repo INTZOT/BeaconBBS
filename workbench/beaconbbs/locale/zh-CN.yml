@@ -1,0 +1,107 @@
+# ============================================================
+# BeaconBBS - Chinese (Simplified) Language Pack
+# ============================================================
+# Flarum 使用 YAML 格式的语言文件。
+# 自定义论坛中需要用到的中文翻译。
+# ============================================================
+
+core:
+  # 论坛基础
+  forum:
+    title: BeaconBBS
+    description: 轻量、现代、共建的社区论坛
+    powered_by: 由 BeaconBBS 驱动
+
+  # 导航
+  nav:
+    home: 首页
+    all_discussions: 全部帖子
+    tags: 版块分类
+    search: 搜索
+    log_in: 登录
+    sign_up: 注册
+    log_out: 退出登录
+    profile: 个人中心
+    settings: 账号设置
+    administration: 管理后台
+
+  # 帖子
+  discussion:
+    new: 发布新帖
+    start: 发起讨论
+    reply: 回复
+    replies: 条回复
+    views: 次浏览
+    last_reply: 最后回复
+    no_results: 暂无帖子
+    locked: 已锁定
+    sticky: 置顶
+    closed: 已关闭
+
+  # 操作
+  action:
+    save: 保存
+    edit: 编辑
+    delete: 删除
+    confirm: 确认
+    cancel: 取消
+    submit: 提交
+    preview: 预览
+    restore: 恢复
+    report: 举报
+
+  # 用户
+  user:
+    member_since: 注册于
+    last_seen: 最近活跃
+    posts: 帖子
+    discussions: 主题
+    joined: 加入时间
+    email: 邮箱
+    username: 用户名
+    password: 密码
+    confirm_password: 确认密码
+    remember_me: 记住我
+    forgot_password: 忘记密码？
+
+  # 通知
+  notification:
+    title: 通知
+    mark_all_read: 全部标记已读
+    empty: 暂无通知
+    mentioned: 提到了你
+    replied: 回复了你的帖子
+
+  # 搜索
+  search:
+    placeholder: 搜索帖子...
+    no_results: 没有找到相关结果
+    all_results: 查看全部结果
+
+  # 错误
+  error:
+    generic: 出了点问题，请稍后重试。
+    not_found: 页面未找到。
+    permission_denied: 权限不足。
+    rate_limit: 操作太频繁，请稍后再试。
+
+  # 邮件
+  email:
+    hello: 你好
+    activate_account: 激活账号
+    reset_password: 重置密码
+    notification_footer: 此邮件由 BeaconBBS 自动发送，请勿回复。
+
+# ============================================================
+# BeaconBBS 自定义翻译
+# ============================================================
+beaconbbs:
+  brand:
+    name: BeaconBBS
+    slogan: 轻量 · 现代 · 共建
+  footer:
+    copyright: "© {year} BeaconBBS. All rights reserved."
+    powered: 基于 Flarum 构建
+  welcome:
+    title: 欢迎来到 BeaconBBS
+    message: 这是一个现代化的社区论坛，欢迎大家友好交流。
